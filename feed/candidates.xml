@@ -4,5 +4,12 @@
     <title>Scan candidates</title>
     <link>https://neuron-vision.github.io/scan-candidates/feed/candidates.xml</link>
     <description>Repos the tiny predictor wants a full scan of.</description>
+    <lastBuildDate>Tue, 15 Dec 2026 14:47:16 +0000</lastBuildDate>
+    <item>
+      <title>pallets/flask</title>
+      <link>https://github.com/pallets/flask</link>
+      <guid>pallets/flask@2026-12-15T14</guid>
+      <description>score 6: recent push, python</description>
+    </item>
   </channel>
 </rss>
