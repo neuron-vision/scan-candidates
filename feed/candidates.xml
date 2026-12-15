@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Scan candidates</title>
+    <link>https://neuron-vision.github.io/scan-candidates/candidates.xml</link>
+    <description>Repos the tiny predictor wants a full scan of.</description>
+  </channel>
+</rss>
