@@ -29,7 +29,7 @@ def render_feed(candidates, now, self_link):
         "    <title>Scan candidates</title>\n"
         f"    <link>{escape(self_link)}</link>\n"
         "    <description>Repos the tiny predictor wants a full scan of.</description>\n"
-        f"    <lastBuildDate>{now.strftime('%a, %d %b %Y %H:%M:%S +0000')}</lastBuildDate>\n"
+        f"    <lastBuildDate>{now.strftime('%a, %d %b %Y %H:00:00 +0000')}</lastBuildDate>\n"
         f"{body}\n"
         "  </channel>\n"
         "</rss>\n"
