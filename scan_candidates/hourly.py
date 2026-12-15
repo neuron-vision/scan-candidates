@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from scan_candidates.feed import render_feed
 from scan_candidates.predict import predict
 
-SELF_LINK = "https://neuron-vision.github.io/scan-candidates/candidates.xml"
+SELF_LINK = "https://neuron-vision.github.io/scan-candidates/feed/candidates.xml"
 
 
 @dataclass(frozen=True)

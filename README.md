@@ -12,9 +12,9 @@ The predictor writes `feed/candidates.xml`. The hourly job commits that file on 
 
 GitHub Pages serves the merged file for free:
 
-`https://neuron-vision.github.io/scan-candidates/candidates.xml`
+`https://neuron-vision.github.io/scan-candidates/feed/candidates.xml`
 
-Turn Pages on for the `main` branch, folder `/feed`. Scanners poll that URL.
+Pages is on for the `main` branch, site root `/`. Scanners poll that URL.
 
 ## Predictor
 
